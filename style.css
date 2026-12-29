@@ -1,0 +1,157 @@
+.hero {
+    position: relative;
+    top: 10%;
+}
+.hero .title {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, 160%);
+    text-align: center;
+    font-size: 50px;
+    background: linear-gradient(to right,#3002fd, #cc0808);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hero-image-one {
+    position: absolute;
+    top: 70%;
+    left: 30%;
+    transform: translate(-50%, -5%);
+    width: 10%;
+}
+.hero-image-two {
+    position: absolute;
+    top: 70%;
+    left: 70%;
+    transform: translate(-50%, -5%);
+    width: 10%;
+}
+.hero .scroll-down {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 40px;
+    background: linear-gradient(to right,#3002fd, #ffffff, #cc0808);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Comic sans MS", sans-serif;
+    /* Image de fond */
+      background-size: cover;       /* Remplit tout l'écran */
+      background-position: center;  /* Centre l'image */
+      background-repeat: no-repeat; /* Évite la répétition */
+      background : linear-gradient(135deg, #060e30 0%, #764ba2 100%);/* Couleur de fallback */
+      min-height: 100vh;            /* Hauteur pleine écran */
+}
+.first-part {
+    position: absolute;
+    top: 15%;
+    left: -3%;
+    width: 100%;    /* ou une largeur relative */
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.text {
+    position: absolute;
+    left: 6%;
+    margin-top: 4%;
+    text-align: center;
+    font-size: 2.5rem;
+    background: linear-gradient(to right,#3002fd, #cc0808);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 100;
+}
+.section-title {
+    position: absolute;
+    left: 10%;
+    text-align: center;
+    font-size: 2.8rem;
+    background: linear-gradient(to right,#3002fd, #cc0808);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 900;
+}
+.second-part {
+    position: absolute;
+    top: 35%;
+    left: -3%;
+    width: 100%;
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.third-part {
+    position: absolute;
+    top: 55%;
+    left: -3%;
+    width: 100%;
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.video-container {
+  position: relative;
+  height: 100%;
+}
+.video-container video {
+  position: relative;
+  left: 10%;
+  margin-top: 6%;
+}
+.fourth-part {
+    position: absolute;
+    top: 95%;
+    left: -3%;
+    width: 100%;
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.fifth-part {
+    position: absolute;
+    top: 115%;
+    left: -3%;
+    width: 100%;
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.sixth-part {
+    position: absolute;
+    top: 135%;
+    left: -3%;
+    width: 100%;
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.seventh-part {
+    position: absolute;
+    top: 155%;
+    left: -3%;
+    width: 100%;
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.eighth-part {
+    position: absolute;
+    top: 175%;
+    left: -3%;
+    width: 100%;
+    height: 18%;      /* hauteur automatique selon le contenu */
+    box-sizing: border-box; /* inclut bordures/padding dans la taille */
+    margin: 5% 0 5% 0;
+}
+.background-image {
+    width: 100%;
+    z-index: -1; /* Assurez-vous que l'image est derrière le contenu */
+}
